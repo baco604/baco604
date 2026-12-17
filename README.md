@@ -4,7 +4,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 ## 🎧 Identity and Access Management
 - **[JoinerMoverLeaver](https://github.com/baco604/jml-lab)**
-- **[TOTPMultiFactorAuthentication]([https://github.com/baco604/authentik-mfa-lab))**
+- **[TOTPMultiFactorAuthentication](https://github.com/baco604/authentik-mfa-lab)**
 - **[HelpDeskEntraID](https://github.com/baco604/HelpDeskEntraID)**
 
 ## ⚠️ Vulnerability Management Projects
