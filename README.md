@@ -6,6 +6,7 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 - **[JoinerMoverLeaver](https://github.com/baco604/jml-lab)**
 - **[TOTPMultiFactorAuthentication](https://github.com/baco604/authentik-mfa-lab)**
 - **[HelpDeskEntraID](https://github.com/baco604/HelpDeskEntraID)**
+- **[SingleSignOn](https://github.com/baco604/sso-lab)**
 
 ## ⚠️ Vulnerability Management Projects
 - **[Vulnerability Management Program Implementation](https://github.com/baco604/vunerability-management-program)**
